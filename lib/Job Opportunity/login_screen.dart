@@ -44,13 +44,12 @@ class _LoginScreenState extends State<LoginScreen> {
                     children: [
                       TextFormField(
                         validator: (value) {
-                          String? result = null;
                           if (value == null || value.isEmpty) {
-                            result =  'Este campo no puede estar vacío';
+                            return 'Este campo no puede estar vacío';
                           }else if (value.length <= 2){
-                            result =   'Este campo debe ser mayor de dos caracteres';
+                            return'Este campo debe ser mayor de dos caracteres';
                           }
-                          return result;
+                          return null;
                         },
                         decoration: const InputDecoration(
                           labelText: 'Usuario',
@@ -61,13 +60,12 @@ class _LoginScreenState extends State<LoginScreen> {
 
                       TextFormField(
                         validator: (value) {
-                          String? result = null;
                           if (value == null || value.isEmpty) {
-                            result =  'Este campo no puede estar vacío';
+                            return 'Este campo no puede estar vacío';
                           }else if (value.length <= 2){
-                            result =   'Este campo debe ser mayor de dos caracteres';
+                            return 'Este campo debe ser mayor de dos caracteres';
                           }
-                          return result;
+                          return null;
                         },
                         keyboardType: TextInputType.name,
                         obscureText: true,
@@ -80,7 +78,9 @@ class _LoginScreenState extends State<LoginScreen> {
 
                       ElevatedButton(
                         onPressed: () {
-                          Navigator.push(context, MaterialPageRoute(builder: (context) => ConfigScreen(),));
+                          if(_formKey.currentState!.validate()){
+                            Navigator.push(context, MaterialPageRoute(builder: (context) => ConfigScreen(),));
+                          }
                         },
                         child: const Text('Enviar'),
                       ),
