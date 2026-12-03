@@ -1,4 +1,4 @@
-import 'package:ejercicios_desde_casa_carmelo/Job%20Opportunity/details.dart';
+import 'package:ejercicios_desde_casa_carmelo/Job%20Opportunity/model/details.dart';
 import 'package:flutter/material.dart';
 
 class DetailsScreen extends StatelessWidget {

@@ -1,4 +1,4 @@
-import 'package:ejercicios_desde_casa_carmelo/Job%20Opportunity/config_screen.dart';
+import 'package:ejercicios_desde_casa_carmelo/Job%20Opportunity/screens/config_screen.dart';
 import 'package:flutter/material.dart';
 
 class LoginScreen extends StatefulWidget {
