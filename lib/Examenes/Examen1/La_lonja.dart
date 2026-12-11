@@ -1,5 +1,3 @@
-import 'package:ejercicios_desde_casa_carmelo/Examenes/Examen1/mock_data.dart';
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
 void main() {

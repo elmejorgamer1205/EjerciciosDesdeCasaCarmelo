@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 
 class Details {
-  var _valueTextField;
-  bool _remote;
-  bool _flutter;
-  bool _android;
-  bool _ios;
-  RangeValues _rangeValues;
+  final _valueTextField;
+  final bool _remote;
+  final bool _flutter;
+  final bool _android;
+  final bool _ios;
+  final RangeValues _rangeValues;
 
   Details(this._valueTextField, this._remote, this._flutter, this._android, this._ios, this._rangeValues);
 
@@ -20,5 +20,5 @@ class Details {
 
   bool get remote => _remote;
 
-  get valueTextField => _valueTextField;
+  dynamic get valueTextField => _valueTextField;
 }

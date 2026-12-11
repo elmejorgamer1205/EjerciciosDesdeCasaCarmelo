@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 class Winner extends StatelessWidget {
-  const Winner({ Key? key }) : super(key: key);
+  const Winner({ super.key });
 
   @override
   Widget build(BuildContext context) {

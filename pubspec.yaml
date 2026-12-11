@@ -84,6 +84,47 @@ flutter:
       - assets/images/png/godzilla/IMAX.png
       - assets/images/png/godzilla/legendary.png
       - assets/images/png/godzilla/Movie Poster.png
+      - assets/images/png/avatars/avatar_1.png
+      - assets/images/png/avatars/avatar_2.png
+      - assets/images/png/avatars/avatar_3.png
+      - assets/images/png/avatars/avatar_4.png
+      - assets/images/png/avatars/avatar_5.png
+      - assets/images/png/avatars/avatar_6.png
+      - assets/images/png/avatars/avatar_7.png
+      - assets/images/png/avatars/avatar_8.png
+      - assets/images/png/avatars/avatar_9.png
+      - assets/images/png/avatars/avatar_10.png
+      - assets/images/png/avatars/avatar_11.png
+      - assets/images/png/avatars/avatar_12.png
+      - assets/images/png/avatars/avatar_13.png
+      - assets/images/png/avatars/avatar_14.png
+      - assets/images/png/avatars/avatar_15.png
+      - assets/images/png/avatars/avatar_16.png
+      - assets/images/png/avatars/avatar_17.png
+      - assets/images/png/avatars/avatar_18.png
+      - assets/images/png/avatars/avatar_19.png
+      - assets/images/png/avatars/avatar_20.png
+      - assets/images/png/avatars/avatar_21.png
+      - assets/images/png/avatars/avatar_22.png
+      - assets/images/png/avatars/avatar_23.png
+      - assets/images/png/avatars/avatar_24.png
+      - assets/images/png/avatars/avatar_25.png
+      - assets/images/png/avatars/avatar_26.png
+      - assets/images/png/avatars/avatar_27.png
+      - assets/images/png/avatars/avatar_28.png
+      - assets/images/png/avatars/avatar_29.png
+      - assets/images/png/avatars/avatar_30.png
+      - assets/images/png/avatars/avatar_31.png
+      - assets/images/png/avatars/avatar_32.png
+      - assets/images/png/avatars/avatar_33.png
+      - assets/images/png/avatars/avatar_34.png
+      - assets/images/png/avatars/avatar_35.png
+      - assets/images/png/avatars/avatar_36.png
+      - assets/images/png/avatars/avatar_37.png
+      - assets/images/png/avatars/avatar_38.png
+      - assets/images/png/avatars/avatar_39.png
+      - assets/images/png/logo.png
+
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
 
