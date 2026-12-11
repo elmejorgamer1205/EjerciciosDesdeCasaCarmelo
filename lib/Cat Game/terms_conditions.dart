@@ -1,4 +1,6 @@
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:flutter_lorem/flutter_lorem.dart';
 
 class TermsConditionsScreen extends StatefulWidget {
   const TermsConditionsScreen({super.key});
@@ -10,8 +12,20 @@ class TermsConditionsScreen extends StatefulWidget {
 class _TermsConditionsScreenState extends State<TermsConditionsScreen> {
   @override
   Widget build(BuildContext context) {
-    // TODO: implement build
-    throw UnimplementedError();
+    final String _terminos = lorem(paragraphs: 3, words: 300);
+    return Scaffold(
+      appBar: AppBar(
+        title: Text("Terminos y Condiciones"),
+        centerTitle: true,
+      ),
+      body: Container(
+        child: Column(
+          children: [
+            Text("")
+          ],
+        ),
+      ),
+    );
   }
 }
 

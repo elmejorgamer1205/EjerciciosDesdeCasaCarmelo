@@ -1,5 +1,5 @@
 import 'package:ejercicios_desde_casa_carmelo/Cat%20Game/terms_conditions.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});

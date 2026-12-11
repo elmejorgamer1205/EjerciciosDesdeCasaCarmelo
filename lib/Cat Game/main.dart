@@ -1,5 +1,5 @@
 import 'package:ejercicios_desde_casa_carmelo/Cat%20Game/home.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   runApp(const MyApp());
@@ -11,6 +11,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     const Color primaryColor = Color.fromRGBO(239, 56, 103, 1);
+    const Color appBarColor = Color.fromRGBO(179, 32, 77, 1);
 
     return MaterialApp(
       debugShowCheckedModeBanner: false,
@@ -18,6 +19,10 @@ class MyApp extends StatelessWidget {
         useMaterial3: true,
         colorScheme: ColorScheme.fromSeed(seedColor: primaryColor),
         scaffoldBackgroundColor: Colors.grey[300],
+        appBarTheme: const AppBarTheme(
+          backgroundColor: appBarColor,
+          foregroundColor: Colors.white,
+        ),
         inputDecorationTheme: const InputDecorationTheme(
           labelStyle: TextStyle(color: Colors.black87),
           floatingLabelStyle: TextStyle(color: Colors.black),
